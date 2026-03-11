@@ -1,0 +1,388 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Cinzel',serif;
+background:black;
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+/* HERO INTRO */
+
+.hero{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+color:white;
+
+text-align:center;
+
+position:relative;
+background:
+linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+url("https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&q=80&w=1920");
+background-size:cover;
+background-position:center;
+
+
+
+}
+
+.hero-content{
+z-index:2;
+}
+
+/* Subtitle */
+
+.subtitle{
+
+font-family:'Cinzel',serif;
+
+font-size:50px;
+
+color:#f5d27a;
+
+margin-bottom:20px;
+
+opacity:0;
+
+animation:fadeIn 2s forwards;
+
+}
+
+/* Names */
+
+.names{
+
+font-size:90px;
+
+letter-spacing:6px;
+
+
+}
+
+.amp{
+
+color:#d4af37;
+
+margin:0 15px;
+
+}
+
+/* Name Animation */
+
+.name1{
+opacity:0;
+transform:translateX(-100px);
+animation:slideLeft 2s forwards;
+animation-delay:1s;
+}
+
+.name2{
+opacity:0;
+transform:translateX(100px);
+animation:slideRight 2s forwards;
+animation-delay:1s;
+}
+
+@keyframes fadeIn{
+to{opacity:1;}
+}
+
+@keyframes slideLeft{
+to{
+opacity:1;
+transform:translateX(0);
+}
+}
+
+@keyframes slideRight{
+to{
+opacity:1;
+transform:translateX(0);
+}
+}
+
+
+/* SAVE HERO SECTION */
+
+.save-hero{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+color:white;
+
+
+background:
+linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+url("https://images.unsplash.com/photo-1519741497674-611481863552");
+
+background-size:cover;
+
+background-position:center;
+background:
+linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80&w=1920')
+no-repeat center center/cover;
+
+}
+
+.save-content{
+max-width:700px;
+}
+
+/* Divider */
+
+.save-hero .divider{
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+gap:15px;
+
+margin-bottom:20px;
+
+}
+
+.save-hero .divider span{
+
+width:100px;
+
+height:2px;
+
+background:#d4af37;
+
+}
+
+.diamond{
+color:#d4af37;
+font-size:18px;
+}
+
+/* Save label */
+
+.save-label{
+
+letter-spacing:6px;
+
+font-size:14px;
+
+margin-bottom:10px;
+
+}
+
+/* Date */
+
+.save-date{
+
+font-family:'Great Vibes',cursive;
+
+font-size:70px;
+
+margin-bottom:20px;
+
+}
+
+/* Quote */
+
+.quote{
+
+font-style:italic;
+
+margin-bottom:30px;
+
+}
+
+/* Button */
+
+.explore-btn{
+
+background:transparent;
+
+border:2px solid #d4af37;
+
+color:white;
+
+padding:12px 30px;
+
+cursor:pointer;
+
+transition:0.3s;
+
+}
+
+.explore-btn:hover{
+
+background:#d4af37;
+
+color:black;
+
+}
+
+
+/* SAVE DATE SECTION */
+
+.save-date-section{
+
+background:#111;
+
+height:100vh;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+padding:100px;
+
+font-size:30px;
+
+}
+
+
+/* COUPLE */
+
+.couple{
+padding:80px;
+font-size:30px;
+background:
+linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+url("https://images.unsplash.com/photo-1520857014576-2c4f4c972b57?auto=format&fit=crop&q=80&w=1920");
+background-size:cover;
+background-position:center;
+}
+
+.photos{
+display:flex;
+justify-content:center;
+gap:40px;
+}
+
+.photos img{
+width:250px;
+border-radius:10px;
+border:3px solid gold;
+}
+
+
+/* STORY */
+
+.story{
+background:#111;
+padding:60px;
+font-size:30px;
+}
+
+
+/* EVENTS */
+
+.events{
+padding:80px;
+font-size:25px;
+}
+
+.cards{
+display:flex;
+justify-content:center;
+gap:20px;
+}
+
+.card{
+background:#8b0000;
+padding:30px;
+border-radius:10px;
+width:200px;
+}
+
+
+/* COUNTDOWN */
+
+.countdown{
+background:#111;
+padding:60px;
+font-size:30px;
+}
+
+
+/* VENUE */
+
+.venue{
+padding:80px;
+}
+
+iframe{
+width:80%;
+height:300px;
+border:none;
+}
+
+
+/* RSVP */
+
+.rsvp{
+background:#8b0000;
+padding:60px;
+}
+
+input,select{
+padding:10px;
+margin:10px;
+width:200px;
+}
+
+button{
+padding:12px 25px;
+background:gold;
+border:none;
+font-size:16px;
+cursor:pointer;
+}
+
+
+/* FLOATING PETALS */
+
+.petal{
+position:fixed;
+top:-10px;
+font-size:20px;
+pointer-events:none;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+0%{
+transform:translateY(-10vh) rotate(0deg);
+opacity:1;
+}
+100%{
+transform:translateY(110vh) rotate(360deg);
+opacity:0;
+}
+}
